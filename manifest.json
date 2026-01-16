@@ -1,0 +1,48 @@
+{
+  "id": "org.akwam.addon.v2",
+  "version": "1.0.1",
+  "name": "Akwam VIP",
+  "description": "Films et Séries (Arabe, Étranger, Asie) depuis Akwam",
+  "types": ["movie", "series"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "akwam_movies_ar",
+      "name": "Films Arabes",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "akwam_movies_en",
+      "name": "Films Étrangers",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "movie",
+      "id": "akwam_movies_asia",
+      "name": "Films Asiatiques",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "akwam_series_en",
+      "name": "Séries Étrangères",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "akwam_series_asia",
+      "name": "Séries Asiatiques",
+      "extra": [{ "name": "search", "isRequired": false }]
+    },
+    {
+      "type": "series",
+      "id": "akwam_shows",
+      "name": "Émissions TV",
+      "extra": [{ "name": "search", "isRequired": false }]
+    }
+  ],
+  "resources": ["catalog", "meta", "stream"],
+  "idPrefixes": ["akwam_"],
+  "logo": "https://ak.sv/assets/images/logo.png"
+}

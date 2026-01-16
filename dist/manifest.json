@@ -1,0 +1,45 @@
+{
+  "id": "org.taxi-cinema.addon",
+  "version": "1.0.0",
+  "name": "Taxi Cinema",
+  "description": "Extension Stremio pour le streaming de films, séries et anime en arabe",
+  "types": ["movie", "series", "anime"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "taxi_movies",
+      "name": "Films Taxi Cinema",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "series",
+      "id": "taxi_series",
+      "name": "Séries Taxi Cinema",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    },
+    {
+      "type": "anime",
+      "id": "taxi_anime",
+      "name": "Anime Taxi Cinema",
+      "extra": [
+        {
+          "name": "search",
+          "isRequired": false
+        }
+      ]
+    }
+  ],
+  "resources": ["catalog", "meta", "stream"],
+  "idPrefixes": ["taxi_"],
+  "logo": "https://usb.txcima.com/static/images/logo.png"
+}
